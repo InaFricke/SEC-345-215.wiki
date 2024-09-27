@@ -14,12 +14,14 @@ Disregard personal opinion to agree with the group.
 
 ### Affinity Bias
 
-### Hal0/Horns Effect
+### Halo/Horns Effect
 
 ### Similarity Bias
 
-### Bias
+### Contrast Effect
 
-### Bias
+### Attribution Bias
 
-### Bias
+### Confirmation Bias
+
+### Conformity Bias
