@@ -135,13 +135,42 @@ Expensive in $$$ and expensive in manpower $$$.
 # EU Cybersecurity Act
 
 **1. History and background of regulation (when, why (background, intentions), and who was responsible for getting it in place)**
+
+Prior laws were fragmented and not conducive.Growing Risks of AI and cyber
+attacks.
+The European Cybersecurity Act (Regulation (EU) 2019/881) entered into force on 27 June 2019.
+
 **2. General description of the regulation**
+
+The act established a EU-wide cybersecurity
+certification. The framework regulates European cybersecurity issues.
+
 **3. Who must comply with the regulation**
+
+Manufacturers and providers 
+Importers
+
 **4. Notes on the specific controls/requirements of the regulation**
+
 **5. The enforcement mechanisms and the penalties for non-compliance**
+
+It is currently voluntary
+It follows a basic cybersecurity certification framework. You can get 3 different levels of assurance / certification. 
+ENISA is attempting to become a permanent part.
+
 **6. Notes on how hard/easy it is for organizations to comply and most challenging controls**
+
+Countries have their own agencies and enforcement mechanisms. Companies can choose what level of compliance they want to reach.
+
 **7. The benefits/value of the regulation**
+
+Builds trust between businesses & consumers. Provides a clear
+standard for businesses to follow. Improves the overall strength of the EU in the modern world.
+
 **8. The potential drawbacks/challenges/weaknesses of the regulation**
+
+Challenges: Compliance Complexity. Resources and Costs. Standardization issues. Supply Chain Compliance
+Issues: Laws lag behind current issues in the industry. It's hard to enforce. It is harder for small businesses to comply.
 
 # GLBA & SOX
 
