@@ -175,13 +175,115 @@ Issues: Laws lag behind current issues in the industry. It's hard to enforce. It
 # GLBA & SOX
 
 **1. History and background of regulation (when, why (background, intentions), and who was responsible for getting it in place)**
+
+Created in response to a previous law called the Glass-Steagall Act back in 1930
+The GLBA was created in 1998 in response to California’s Charter Pacific Bank of Agoura Hills scandal of 1997. It is run today and managed by federal government sectors. SOX was created in 2002 in response to the Enron Scandal of 2001.
+
 **2. General description of the regulation**
+
+GLBA's 3 rules
+1. Financial Privacy Rule
+
+2. Safeguards Rule
+
+3. Pretexting Provisions
+
+To Be SOX compliant
+
+- Implement internal controls that protect financial data
+
+- File regular reports with the Securities and Exchange Commission
+
+- Pass an annual independent audit of financial statements
+
 **3. Who must comply with the regulation**
+
+Companies that offer financial goods or services
+
 **4. Notes on the specific controls/requirements of the regulation**
+
+GLBA
+- right to know (if data is being sold, how its being protected)
+
+- right to opt-out
+
+SOX
+- certification
+
+- audits
+
+- recordkeeping
+
 **5. The enforcement mechanisms and the penalties for non-compliance**
+
+GLBA 
+
+- enforced by FTC
+- institutions in violation can receive $100,000 fines per violation
+- individuals can receive $10,000 fines per violation
+- Individuals can receive prison sentences of up to 5 years
+
+SOX
+
+- enforced by SEC
+- Can keep individuals who have violated SOX from holding important positions within
+companies
+- Can remove companies from stock exchanges
+
 **6. Notes on how hard/easy it is for organizations to comply and most challenging controls**
+
+SOX
+
+- Three Requirements
+- Filing accurate financial reports certified by corporate executives
+- Implementing appropriate internal controls
+- Passing regular audits
+- Can be intricate
+- Audits need to be done yearly
+
+GLBA
+
+- Requires company to have an information security system
+- To ensure the security of information gathered/provided about their customers
+- To protect against potential threat actors/risks
+
 **7. The benefits/value of the regulation**
+
+GLBA
+
+Heightened Investor Confidence in Financial Disclosures
+- Improves Accuracy of Financial Statements
+- More Willing to Invest
+- Negative Effects of Noncompliance
+
+Lowers Incentive for Corporate Fraud
+- Large Fines & Sentences
+
+Improves Cybersecurity
+- Data Security Controls
+
+Protects Whistleblowers
+- Large Fines & Sentences
+
+SOX
+
+*  Heightened Investor Confidence in Financial Disclosures (Improves Accuracy of Financial Statements, More Willing to Invest, Negative Effects of Noncompliance)
+* Lowers Incentive for Corporate Fraud (Large Fines & Sentences)
+* Improves Cybersecurity (Data Security Controls)
+* Protects Whistleblowers (Large Fines & Sentences)
+
 **8. The potential drawbacks/challenges/weaknesses of the regulation**
+
+GLBA
+
+leads to risker financial practices (combining deposit banking and investment banking
+
+SOX
+
+Generally well-liked act
+- increased transparency with investors
+
+High cost of implementation and upkeep (resources, auditor expense)
 
 # HIPAA
 
