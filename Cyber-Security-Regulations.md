@@ -299,13 +299,55 @@ High cost of implementation and upkeep (resources, auditor expense)
 # NYDFS
 
 **1. History and background of regulation (when, why (background, intentions), and who was responsible for getting it in place)**
+
+March 2017, Created due to threats targeting financial institutions. Intended to protect sensitive financial data within New York’s financial services industry.
+
 **2. General description of the regulation**
+
+Also known as 23 NYCRR 500,(New York Codes, Rules and Regulations) NYDFS sets mandatory cybersecurity standards for financial service companies operating in New York. Its objective was to establish a comprehensive cybersecurity framework that includes requirements like risk assessments, data protection measures, and incident response protocols.
+
 **3. Who must comply with the regulation**
+
+- Banks
+- Insurance companies
+- Mortgage companies
+- Financial service providers regulated by NYDF
+
+Affected Industries
+
+- Financial services
+- Insurance
+- Investment
+- Lending
+
+
 **4. Notes on the specific controls/requirements of the regulation**
+
+Risk assessments, Penetration Testing, Encryption requirements (Cryptography), MFA.
+
 **5. The enforcement mechanisms and the penalties for non-compliance**
+
+Specific financial penalties were not disclosed and these regulations were not acted on for several years after the regulations’ existence. However, after a couple years, New York State filed against the American Title Insurance Company, which settled for 1 million dollars. After this filing, New York State is now a lot more comfortable enforcing its penalties, with amounts ranging from 1-3 million dollars.
+
 **6. Notes on how hard/easy it is for organizations to comply and most challenging controls**
+
+Complexity and technicality (technical language in document), resource-intensive ( Financial, personnel, and ongoing updates or training), regulation updates (requirements are continuously updated).
+
 **7. The benefits/value of the regulation**
+
+Enhanced Security (Mandates a proactive cybersecurity posture, including risk assessments, incident response plans, and continuous monitoring.)
+
+Improved Accountability and Governance (Controls require that the CISO and senior leadership have oversight)
+
+Standardization Across Financial Services (Acts as an initial benchmark for cybersecurity)
+
 **8. The potential drawbacks/challenges/weaknesses of the regulation**
+
+Cost Barriers for Small Institutions (Compliance requirements, include surveillance, multi-factor identification, and audits, can be prohibitively expensive, limiting competition.)
+
+Administrative Burden (Extensive documentation, regular audits, and annual attestations can shift focus from risk management to mere compliance.)
+
+Dynamic Regulatory Demands (Constantly evolving standards pose financial and operational challenges)
 
 # PCI DSS
 
